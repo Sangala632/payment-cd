@@ -17,12 +17,12 @@ data:
   # USER_PORT: "8080"
   # AMQP_HOST: "rabbitmq"
   # AMQP_PORT: "5672"
-  CART_HOST: {{ .Values.configMap.CART_HOST }}
-  CART_PORT: {{ .Values.configMap.CART_PORT }}
-  USER_HOST: {{ .Values.configMap.USER_HOST }}
-  USER_PORT: {{ .Values.configMap.USER_PORT }}
-  AMQP_HOST: {{ .Values.configMap.AMQP_HOST }}
-  AMQP_PORT: {{ .Values.configMap.AMQP_PORT }}
+  CART_HOST: "{{ .Values.configMap.CART_HOST }}"
+  CART_PORT: "{{ .Values.configMap.CART_PORT }}"
+  USER_HOST: "{{ .Values.configMap.USER_HOST }}"
+  USER_PORT: "{{ .Values.configMap.USER_PORT }}"
+  AMQP_HOST: "{{ .Values.configMap.AMQP_HOST }}"
+  AMQP_PORT: "{{ .Values.configMap.AMQP_PORT }}"
 
 ---
 apiVersion: v1
